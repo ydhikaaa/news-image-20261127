@@ -9,11 +9,13 @@ one page of illustrated world news from a single day — Friday 27 November 2026
 
 ## What's on the page
 
-- 44 stories from 8 regions, every one from Friday 27 November 2026
-- 16 numbered pictured stories with drawn scenes (illustrations, not photographs)
-- "THE DAY IN NUMBERS" panel and a "WHERE IT HAPPENED" world map with numbered pins
-- Status labels (OFFICIAL / REPORTED / CLAIM / ON RECORD) with a "HOW SURE" legend
-- A DATE CHECK box naming the older stories deliberately left out
+- 44 stories from 11 regions and 24 fields, every one from Friday 27 November 2026
+- 13 numbered pictured stories with drawn scenes (illustrations, not photographs),
+  each with an in-scene banner, plus 31 more stories in the ALSO list
+- "THE DAY IN NUMBERS" panel (six stats) and a "WHERE IT HAPPENED" world map with numbered pins
+- Status labels (OFFICIAL / REPORTED / CLAIM / ON RECORD) with a "HOW SURE" legend,
+  and a status letter (O / R / CL) on every ALSO item
+- A two-way DATE CHECK box: older stories deliberately left out, and events not yet happened
 
 ## Files
 
