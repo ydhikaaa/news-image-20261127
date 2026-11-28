@@ -1,5 +1,16 @@
 # Sources — THE WORLD IN ONE DAY, Friday 27 November 2026
 
+ROUND 2 LAYOUT (current entry.png): 13 pictured stories in the winners'
+geometry (3 large + 2 rows of 5): 2 Pacific Archer, 3 Asian stocks,
+1 NZ final count, 5 DWP cyber, 6 Mackenzie, 7 Bill 21, 17 Bundestag budget,
+9 Gaza, 10 Mexico–DEA, 11 Uganda Ebola trial, 8 Malinin, 12 Márquez,
+15 Bogor. All other stories below appear in the ALSO list (14–44).
+Regions re-bucketed: Europe 8 · South Asia 9 · N. America 5 · Middle East 4 ·
+Africa 4 · Oceania 3 · Latin America 3 · E. Europe 2 · East Asia 2 ·
+SE Asia 2 · World 2 = 44. DATE CHECK also lists not-yet-happened events:
+Spain's general election (Sun 29), Taiwan local elections (Sat 28),
+Victoria state election (Sat 28).
+
 All 44 stories happened or were first reported on Friday 27 November 2026.
 Status labels: OFFICIAL = authority's own statement; REPORTED = wires/officials
 carried it; CLAIM = one side's account, labelled; ON RECORD = said publicly.
