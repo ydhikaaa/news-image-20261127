@@ -27,6 +27,10 @@ def main():
         print("entry.png not found", file=sys.stderr)
         return 1
     dest = os.path.join(out_dir, "entry.png")
+    try:
+        os.makedirs(out_dir, exist_ok=True)
+    except OSError:
+        pass
     shutil.copyfile(src, dest)
     try:
         os.chmod(dest, 0o644)
